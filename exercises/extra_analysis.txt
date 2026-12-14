@@ -1,0 +1,35 @@
+== Bài 1: escalation cost hoà vốn
+A: model+tool $3.2000/100 ticket, 8 escalate, 92 resolved
+B: model+tool $0.4000/100 ticket, 30 escalate, 70 resolved
+H* = (3.20×70 − 0.40×92) / (30×92 − 8×70) = $0.0851/ticket -> cả hai $0.04218/resolved
+B @ $1.50: human escalation chiếm 99.1% tổng cost
+
+== Bài 3: human_cost_usd=0.0
+Sonnet-only: $0.00819/resolved
+  th 0.0: resolution 81.8%, $0.00049/resolved 
+  th 0.1: resolution 81.8%, $0.00049/resolved 
+  th 0.2: resolution 81.8%, $0.00049/resolved 
+  th 0.3: resolution 81.8%, $0.00049/resolved 
+  th 0.4: resolution 84.7%, $0.00101/resolved 
+  th 0.5: resolution 87.4%, $0.00145/resolved 
+  th 0.6: resolution 90.5%, $0.00199/resolved 
+  th 0.7: resolution 93.8%, $0.00249/resolved 
+  th 0.8: resolution 97.1%, $0.00388/resolved 
+  th 0.9: resolution 98.0%, $0.00620/resolved 
+  th 1.0: resolution 98.3%, $0.00860/resolved đắt hơn Sonnet-only
+Chọn ngưỡng 0.6: $0.00199/resolved, so với Sonnet-only -75.6%
+
+== Bài 3: human_cost_usd=1.5
+Sonnet-only: $0.03413/resolved
+  th 0.0: resolution 81.8%, $0.33423/resolved đắt hơn Sonnet-only
+  th 0.1: resolution 81.8%, $0.33423/resolved đắt hơn Sonnet-only
+  th 0.2: resolution 81.8%, $0.33423/resolved đắt hơn Sonnet-only
+  th 0.3: resolution 81.8%, $0.33423/resolved đắt hơn Sonnet-only
+  th 0.4: resolution 84.7%, $0.27197/resolved đắt hơn Sonnet-only
+  th 0.5: resolution 87.4%, $0.21769/resolved đắt hơn Sonnet-only
+  th 0.6: resolution 90.5%, $0.15945/resolved đắt hơn Sonnet-only
+  th 0.7: resolution 93.8%, $0.10164/resolved đắt hơn Sonnet-only
+  th 0.8: resolution 97.1%, $0.04868/resolved đắt hơn Sonnet-only
+  th 0.9: resolution 98.0%, $0.03681/resolved đắt hơn Sonnet-only
+  th 1.0: resolution 98.3%, $0.03454/resolved đắt hơn Sonnet-only
+Chọn ngưỡng 1.0: $0.03454/resolved, so với Sonnet-only +1.2%
